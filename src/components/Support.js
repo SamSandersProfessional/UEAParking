@@ -51,7 +51,7 @@ export function Support()
                             </div>
 
                             <div>
-                              <em> Contact an admin directly at: <strong>07856463579</strong> </em>
+                              <em> Contact an admin directly at: <strong>01234567890</strong> </em>
                             </div>
 
                             <div class="modal-footer">
